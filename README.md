@@ -1,6 +1,6 @@
 # Projet Algo 2
 
-
+gcc -Wall -o pacman_player pacman.o player.c -lm
 
 ## Getting started
 
